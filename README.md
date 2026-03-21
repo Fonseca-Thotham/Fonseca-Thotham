@@ -1,4 +1,4 @@
-<h1 align="center">👋 Olá, eu sou Matheus Fonseca</h1>
+<h1 align="center">Olá, eu sou Matheus Fonseca</h1>
 
 <p align="center">
 💻 Desenvolvedor Full Stack <br>
@@ -93,11 +93,9 @@ Node.js • Express • PostgreSQL
 # 📫 Contato
 
 💼 LinkedIn  
-(adicione seu linkedin aqui)
+www.linkedin.com/in/fonsecamatheuss
 
 📧 Email  
 matheusfonsecade@hotmail.com
 
 ---
-
-⭐ Sempre buscando aprender, evoluir e construir projetos cada vez melhores.
