@@ -1,14 +1,103 @@
-<h1 align="center"> Matheus Fonseca </h1>
+<h1 align="center">👋 Olá, eu sou Matheus Fonseca</h1>
 
-<h4 align="center">Graduando em Ciências da Computação, apaixonado por Psicologia e ainda mais pelo Clube Atlético Mineiro.
-Desenvolvedor proativo, comunicativo, interessado, apaixonado por tecnologia e design UX, focado em toda a experiência do usuário.<h4/>
-<h3 align="center"> Ferramentas </h3>
-<div align="center" <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg"  width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg" width="40" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" />
-<br><br/>
-<h3 align="center"> Contatos </h3> 
-<div>
-<a href="https://instagram.com/fonseca.mfs" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href = "mailto:matheusfonsecade@hotmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/fonsecamatheus-ti" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-</div>
+<p align="center">
+💻 Desenvolvedor Full Stack <br>
+🎓 Estudante de Ciência da Computação <br>
+🚀 Focado em construir aplicações web modernas e escaláveis
+</p>
 
+---
+
+# 🚀 Sobre mim
+
+Sou um desenvolvedor apaixonado por tecnologia e resolução de problemas.  
+Atualmente estudo **Ciência da Computação** e desenvolvo projetos **Full Stack** utilizando tecnologias modernas do ecossistema JavaScript.
+
+Busco constantemente evoluir minhas habilidades criando aplicações reais, escaláveis e bem estruturadas.
+
+---
+
+# 🧠 Tecnologias
+
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- React
+
+### Backend
+- Node.js
+- Express
+
+### Banco de Dados
+- MongoDB
+- PostgreSQL
+
+### Ferramentas
+- Git
+- GitHub
+- Docker
+- REST APIs
+
+---
+
+# 📌 Projetos em Destaque
+
+### 📋 Sistema de Tarefas Full Stack
+Aplicação completa para gerenciamento de tarefas.
+
+Funcionalidades:
+- CRUD completo
+- Integração frontend + backend
+- Persistência em banco de dados
+
+Tecnologias:
+React • Node.js • MongoDB
+
+🔗 Repositório  
+https://github.com/Fonseca-Thotham/Sistemas-de-Tarefas-CRUD-Full-Stack
+
+---
+
+### ⚙️ API REST
+API para gerenciamento de dados com estrutura profissional.
+
+Funcionalidades:
+- CRUD
+- Rotas organizadas
+- Integração com banco de dados
+
+Tecnologias:
+Node.js • Express • PostgreSQL
+
+---
+
+# 📊 Estatísticas do GitHub
+
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Fonseca-Thotham&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fonseca-Thotham&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+# 🎯 Atualmente focado em
+
+- Desenvolvimento Full Stack
+- Arquitetura de APIs
+- Aplicações web escaláveis
+- Boas práticas de desenvolvimento
+
+---
+
+# 📫 Contato
+
+💼 LinkedIn  
+(adicione seu linkedin aqui)
+
+📧 Email  
+matheusfonsecade@hotmail.com
+
+---
+
+⭐ Sempre buscando aprender, evoluir e construir projetos cada vez melhores.
