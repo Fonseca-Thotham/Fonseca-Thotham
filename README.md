@@ -20,14 +20,6 @@ Desenvolvo aplicações web full stack com JavaScript, do front-end em React a A
 
 ## 🚀 Projetos em destaque
 
-### [AI Task Generator](https://github.com/Fonseca-Thotham/ai-task-generator)
-
-API REST que usa inteligência artificial (Google Gemini) para transformar um objetivo do usuário em uma lista de tarefas práticas. Inclui documentação interativa com Swagger.
-
-**Stack:** Node.js · Express · Google Gemini API · Swagger/OpenAPI
-
-🔗 [Documentação da API (deploy)](https://ai-task-generator-q4vl.onrender.com/api-docs) · [Repositório](https://github.com/Fonseca-Thotham/ai-task-generator)
-
 ### [Sistema de Tarefas — CRUD Full Stack](https://github.com/Fonseca-Thotham/Sistemas-de-Tarefas-CRUD-Full-Stack)
 
 Aplicação full stack de gerenciamento de tarefas com operações completas de criação, leitura, atualização e exclusão (CRUD), integrando front-end em React com back-end em Node.js via API REST.
@@ -35,6 +27,12 @@ Aplicação full stack de gerenciamento de tarefas com operações completas de 
 **Stack:** React · Axios · CSS · Node.js · Express
 
 🔗 [Aplicação publicada](https://sistema-de-tarefas-frontend.vercel.app) · [Repositório](https://github.com/Fonseca-Thotham/Sistemas-de-Tarefas-CRUD-Full-Stack)
+
+### AI Task Generator — projeto em conclusão 🚧
+
+API REST que usa inteligência artificial (Google Gemini) para transformar um objetivo do usuário em uma lista de tarefas práticas, com documentação interativa com Swagger.
+
+**Stack:** Node.js · Express · Google Gemini API · Swagger/OpenAPI
 
 ## 📫 Contato
 
