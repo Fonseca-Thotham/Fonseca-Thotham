@@ -22,9 +22,9 @@ Desenvolvo aplicações web full stack com JavaScript, do front-end em React a A
 
 ### [AI Task Generator](https://github.com/Fonseca-Thotham/ai-task-generator)
 
-API REST que usa inteligência artificial (Google Gemini) para transformar um objetivo do usuário em uma lista de tarefas estruturada, com título, descrição e prioridade. Inclui documentação interativa com Swagger.
+API REST que usa inteligência artificial (OpenAI) para transformar um objetivo do usuário em uma lista de tarefas práticas. Inclui documentação interativa com Swagger.
 
-**Stack:** Node.js · Express · Google Gemini API · Swagger/OpenAPI
+**Stack:** Node.js · Express · OpenAI API · Swagger/OpenAPI
 
 🔗 [Documentação da API (deploy)](https://ai-task-generator-q4vl.onrender.com/api-docs) · [Repositório](https://github.com/Fonseca-Thotham/ai-task-generator)
 
