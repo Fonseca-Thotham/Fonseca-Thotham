@@ -28,11 +28,13 @@ Aplicação full stack de gerenciamento de tarefas com operações completas de 
 
 🔗 [Aplicação publicada](https://sistema-de-tarefas-frontend.vercel.app) · [Repositório](https://github.com/Fonseca-Thotham/Sistemas-de-Tarefas-CRUD-Full-Stack)
 
-### AI Task Generator — projeto em conclusão 🚧
+### [AI Task Generator](https://github.com/Fonseca-Thotham/ai-task-generator)
 
 API REST que usa inteligência artificial (Google Gemini) para transformar um objetivo do usuário em uma lista de tarefas práticas, com documentação interativa com Swagger.
 
 **Stack:** Node.js · Express · Google Gemini API · Swagger/OpenAPI
+
+🔗 [Aplicação publicada](https://ai-task-generator-q4vl.onrender.com) · [Repositório](https://github.com/Fonseca-Thotham/ai-task-generator)
 
 ## 📫 Contato
 
