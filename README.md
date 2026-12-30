@@ -1,47 +1,29 @@
-# Olá, eu sou Matheus Fonseca 👋
+# Olá, eu sou o Matheus Fonseca
 
-**Estudante de Ciência da Computação | JavaScript • React • Node.js**
+Sou estudante de Ciência da Computação (Descomplica, EAD, 4º semestre) e moro em Brasília/DF. Antes da faculdade, fiz a formação em Desenvolvimento de Software da Trybe, e desde então venho construindo projetos para transformar estudo em prática — principalmente com JavaScript, React e Node.js.
 
-- 🎓 Graduando em Ciência da Computação pela **Descomplica** — 4º semestre (EAD)
-- 📍 Brasília/DF · Disponível para trabalho **remoto** ou em Brasília
-- 💼 Buscando oportunidade de **estágio ou desenvolvedor júnior** em tecnologia, com disponibilidade integral
-- 🌎 Inglês intermediário
+Estou buscando minha primeira oportunidade em tecnologia, como estagiário ou desenvolvedor júnior. Tenho disponibilidade integral e posso trabalhar remoto ou presencial/híbrido em Brasília. Inglês intermediário.
 
-## Sobre mim
+## O que eu uso
 
-Desenvolvo aplicações web full stack com JavaScript, do front-end em React a APIs REST com Node.js e Express. Gosto de transformar problemas reais em produtos funcionais, com código organizado, documentação clara e deploy publicado para que qualquer pessoa possa testar.
+JavaScript, HTML e CSS no dia a dia; React no front-end; Node.js e Express no back-end, com APIs REST documentadas em Swagger. SQL básico, Git e GitHub para versionar tudo, e deploy publicado dos projetos para qualquer pessoa testar sem precisar rodar nada.
 
-## 🛠️ Stack
-
-- **Linguagens:** JavaScript, HTML5, CSS3, SQL
-- **Front-end:** React, HTML, CSS
-- **Back-end:** Node.js, Express, APIs REST
-- **Ferramentas e práticas:** Git, GitHub, documentação com Swagger/OpenAPI, variáveis de ambiente
-
-## 🚀 Projetos em destaque
+## Projetos
 
 ### [Sistema de Tarefas — CRUD Full Stack](https://github.com/Fonseca-Thotham/Sistemas-de-Tarefas-CRUD-Full-Stack)
 
-Aplicação full stack de gerenciamento de tarefas com operações completas de criação, leitura, atualização e exclusão (CRUD), integrando front-end em React com back-end em Node.js via API REST.
+CRUD completo de tarefas que fiz para integrar front e back de verdade: React consumindo uma API em Node/Express, com validação no servidor e teste da tela. As tarefas ficam em memória por enquanto — ligar um banco de dados é o próximo passo que já está no meu plano de estudos.
 
-**Stack:** React · Axios · CSS · Node.js · Express
-
-🔗 [Aplicação publicada](https://sistema-de-tarefas-frontend.vercel.app) · [Repositório](https://github.com/Fonseca-Thotham/Sistemas-de-Tarefas-CRUD-Full-Stack)
+Stack: React · Axios · Node.js · Express — [aplicação publicada](https://sistema-de-tarefas-frontend.vercel.app)
 
 ### [AI Task Generator](https://github.com/Fonseca-Thotham/ai-task-generator)
 
-API REST que usa inteligência artificial (Google Gemini) para transformar um objetivo do usuário em uma lista de tarefas práticas, com documentação interativa com Swagger.
+Você escreve um objetivo e ele devolve uma lista de tarefas gerada pelo Google Gemini. Fiz para praticar integração com API externa: chave em variável de ambiente, tratamento de limite de uso e migração de provedor quando a cota da primeira API acabou.
 
-**Stack:** Node.js · Express · Google Gemini API · Swagger/OpenAPI
+Stack: Node.js · Express · Google Gemini API · Swagger — [aplicação publicada](https://ai-task-generator-q4vl.onrender.com)
 
-🔗 [Aplicação publicada](https://ai-task-generator-q4vl.onrender.com) · [Repositório](https://github.com/Fonseca-Thotham/ai-task-generator)
+## Contato
 
-## 📫 Contato
+[LinkedIn](https://www.linkedin.com/in/fonsecamatheuss/) · matheusfonsecade@hotmail.com
 
-- **LinkedIn:** [linkedin.com/in/fonsecamatheuss](https://www.linkedin.com/in/fonsecamatheuss/)
-- **E-mail:** [matheusfonsecade@hotmail.com](mailto:matheusfonsecade@hotmail.com)
-- **GitHub:** [github.com/Fonseca-Thotham](https://github.com/Fonseca-Thotham)
-
----
-
-Aberto a oportunidades de estágio e posições júnior em desenvolvimento de software — remoto ou em Brasília/DF. Vamos conversar!
+Se você está contratando para estágio ou posição júnior em tecnologia, remoto ou em Brasília, vamos conversar.
